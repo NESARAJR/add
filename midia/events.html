@@ -1,0 +1,119 @@
+<html>
+<head>
+</head>
+<!--ON CLICK EVENT
+<script>
+function clickevent()
+{
+document.getElementById("output").innerHTML="BUTTON CLICKED";
+} 
+</script>
+
+<body>
+<h2>CLICK EVENT</h2>
+<button onclick ="clickevent()">clikme</button>
+<p id="output">
+</p>
+</body>
+
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- MOUSEOVER EVENT
+<body>
+<script>
+function mouseevent()
+{
+document.getElementById("output").style.color="#00b3b3";
+} 
+</script>
+<h1>
+<p id="output" onmouseover="mouseevent()">
+MOUSE ON ME
+</p>
+</h2>
+</body>
+
+-->
+
+
+
+
+
+
+
+
+
+<!--ON KEYUP 
+<script>
+
+function showtext()
+{
+let name =document.getElementById("name").value;
+document.getElementById("output").innerHTML=name;
+}
+</script>
+<body>
+enter name:<input type="text" id="name" onkeyup="showtext()">
+<p id="output"><p>
+-->
+
+
+
+
+
+<!--ON CHANGE EVENT-->
+<body>
+<script>
+function changeevent()
+{
+
+let inputvalue=document.getElementById("dept").value;
+document.getElementById("output").innerHTML="selected department:"+inputvalue;
+} 
+</script>
+<h6>
+<select id="dept" onchange="changeevent()">
+<option>ECE</option>
+<option>EEE</option>
+<option>CSBS</option>
+<option>CSC</option>
+</select>
+</h6>
+<h1>
+<p id="output">
+</p>
+</h1>
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

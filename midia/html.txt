@@ -1,0 +1,10 @@
+<html>
+<body>
+<h2> Java Script prompt<h2>
+<button onclick="my()">Try   it </button>
+<pi>id="dm"</p>
+<script>
+
+</script>
+</body>
+</html>
